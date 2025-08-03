@@ -2,12 +2,12 @@
 
 Projeto prático desenvolvido na disciplina de **Algoritmos e Programação 2** do curso de **Análise e Desenvolvimento de Sistemas (ADS)** no **IFSP São Carlos** – semestre 2025/1.
 
-## 🔧 Tecnologias
+## Tecnologias
 - Linguagem C  
 - Compilador GCC  
 - Ambiente Linux (terminal integrado do VS Code)
 
-## 📂 Estrutura de Arquivos
+## Estrutura de Arquivos
 ```
 ├── emprestimo.c / emprestimo.h
 ├── livro.c / livro.h
@@ -46,4 +46,4 @@ gcc main.c menu.c usuario.c livro.c emprestimo.c relatorio.c -o app
 - Curso: ADS – IFSP São Carlos (2025/1)
 
 ---
-💡 *Este projeto tem fins acadêmicos e foi desenvolvido para prática de programação estruturada em C.*
+*Este projeto tem fins acadêmicos e foi desenvolvido para prática de programação estruturada em C.*
